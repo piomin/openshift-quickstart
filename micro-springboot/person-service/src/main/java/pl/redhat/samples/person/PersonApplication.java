@@ -4,7 +4,7 @@ import com.blazebit.persistence.Criteria;
 import com.blazebit.persistence.CriteriaBuilderFactory;
 import com.blazebit.persistence.integration.view.spring.EnableEntityViews;
 import com.blazebit.persistence.spi.CriteriaBuilderConfiguration;
-import com.blazebit.persistence.spring.data.repository.config.EnableBlazeRepositories;
+import pl.redhat.samples.person.config.EnableBlazeJpaRepositories;
 import com.blazebit.persistence.view.EntityViewManager;
 import com.blazebit.persistence.view.spi.EntityViewConfiguration;
 import org.springframework.boot.SpringApplication;
@@ -15,7 +15,7 @@ import jakarta.persistence.EntityManagerFactory;
 import jakarta.persistence.PersistenceUnit;
 
 @SpringBootApplication
-@EnableBlazeRepositories
+@EnableBlazeJpaRepositories
 @EnableEntityViews
 public class PersonApplication {
 
